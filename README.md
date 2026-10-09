@@ -26,26 +26,34 @@ I'm continuously developing my skills in **Data Analytics, Data Engineering, Pyt
 
 ## 🛠️ Tech Stack
 
-### Languages & Data
-
+### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,postgres" alt="Python, Java, MySQL and PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript" alt="Python, Java, JavaScript and TypeScript" />
+</p>
+
+### 📊 Data & Analytics
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL and PostgreSQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+  <img src="https://skillicons.dev/icons?i=powerbi" alt="Power BI" />
 </p>
 
-### Development & Tools
-
+### 🌐 Frameworks & Development
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,typescript,javascript,react,nextjs,nodejs,fastapi" alt="Git, GitHub, TypeScript, JavaScript, React, Next.js, Node.js and FastAPI" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind" alt="React, Next.js, Node.js, FastAPI and Tailwind CSS" />
 </p>
 
-### Areas of Interest
+### 🗄️ Databases & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,prisma" alt="Git, GitHub and Prisma" />
+</p>
 
-- Data Analytics and Business Intelligence
-- Data Engineering and Data Pipelines
-- Machine Learning and Computer Vision
-- Backend and Full-Stack Development
-- Cloud Data Platforms and Modern Data Architecture
+### 🧠 Areas of Interest
+- Data Analytics & Business Intelligence
+- Data Engineering & Data Pipelines
+- Machine Learning & Computer Vision
+- Big Data & Cloud Computing
+- Full-Stack Development
 
 ## 🚀 Featured Projects
 
