@@ -1,46 +1,102 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=54B8FF&size=45&center=true&vCenter=true&width=1000&lines=HELLO,+My+Name+is+Pedro+Henrique;I'm+21+years+old;I'm+from+Brasília,+DF;I'm+a+Computer+Science+student;Welcome!+:%29)](https://git.io/typing-svg)
+<!-- Pedro Henrique | GitHub Profile README -->
 
+<h1 align="center">Pedro Henrique</h1>
+<h3 align="center">Computer Science Student | Data & Analytics | Software Development</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedroscl">LinkedIn</a> · Brasília, Brazil 🇧🇷
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=54B8FF&center=true&vCenter=true&width=750&lines=Turning+data+into+insights;Building+solutions+with+code;Exploring+Data+Engineering+and+AI" alt="Typing SVG" />
+</p>
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Pedro Henrique**, from **Brasília, Brazil 🇧🇷**  
-I’m passionate about data, technology, and building things that make an impact.
+I'm a **Computer Science student** and **Data Intern at Banco do Brasil**, interested in transforming data into useful insights and building technology solutions to real-world problems.
 
-- 🔭 Working as a **Data Engineer & Data Analyst at Banco do Brasil**  
-- 🎓 Studying **Computer Science (7th semester)**  
-- 💡 Expanding my skills in **Python, SQL, Data Engineering, and Machine Learning**  
-- ⚡ In my free time, I love **exploring new data tools, solving programming challenges,** and **developing personal projects**
+In my current role, I work with **data, SQL, reports, studies, and dashboards**, supporting analysis and decision-making. Alongside my professional experience, I develop personal projects involving software development, machine learning, and computer vision.
 
+I'm continuously developing my skills in **Data Analytics, Data Engineering, Python, SQL, and Artificial Intelligence**, while exploring technologies and practices that help build reliable, scalable solutions.
 
-## 🧠 Tech Stack
+- 📊 **Professional experience:** Data analysis, SQL, reporting, and dashboards
+- 🎓 **Education:** B.Sc. in Computer Science (in progress)
+- 🧠 **Interests:** Data Engineering, Analytics, Machine Learning, and Software Development
+- 🚀 **Currently focused on:** Building practical projects and expanding my knowledge of modern data platforms
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="40" alt="MySQL logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="Pandas logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java logo" />
-  <img width="12" />
-</div>
+## 🛠️ Tech Stack
 
+### Languages & Data
 
-## 🌐 Connect with Me
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,postgres" alt="Python, Java, MySQL and PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+</p>
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/pedroscl" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn logo" />
-  </a>
-  <img width="12" />
-  <a href="https://www.instagram.com/pedrooscl/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram logo" />
-  </a>
-  <img width="12" />
-</div>
+### Development & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,typescript,javascript,react,nextjs,nodejs,fastapi" alt="Git, GitHub, TypeScript, JavaScript, React, Next.js, Node.js and FastAPI" />
+</p>
+
+### Areas of Interest
+
+- Data Analytics and Business Intelligence
+- Data Engineering and Data Pipelines
+- Machine Learning and Computer Vision
+- Backend and Full-Stack Development
+- Cloud Data Platforms and Modern Data Architecture
+
+## 🚀 Featured Projects
+
+### 🤟 AI Libras Translator
+
+A computer vision and machine learning project designed to recognize Libras signs and convert them into text, with the possibility of audio output.
+
+- **Technologies:** Python, MediaPipe, TensorFlow/Keras, LSTM
+- **Focus:** Landmark extraction, sequential data, model training, and real-time sign recognition
+- **Goal:** Explore how AI can improve accessibility and communication
+
+[View project on GitHub](https://github.com/PedroSCL/IA_Tradu-o_LIBRAS)
+
+### 🧡 Fixsi — Service Marketplace
+
+A platform concept connecting customers with service professionals and tool rental providers, designed to simplify service discovery, communication, and hiring.
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
+- **Backend:** Fastify, Zod, JWT, Socket.IO
+- **Data & integrations:** PostgreSQL, Prisma, and Asaas payment integration in sandbox
+- **Deployment and infrastructure:** Project work with Vercel and Neon
+
+**Focus:** Full-stack development, API design, database modeling, authentication, and product development.
+
+[View project on GitHub](https://github.com/PedroSCL/fixsi)
+
+## 📚 Continuous Learning
+
+I believe in learning by building. I use personal projects to strengthen my programming fundamentals, explore new tools, and connect theory with practical applications.
+
+My current learning interests include:
+
+- SQL and data modeling
+- Data Warehouses, Data Lakes, and Big Data concepts
+- Cloud platforms such as AWS and Azure
+- Data processing and machine learning workflows
+
+## 📫 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/pedroscl"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
+  <a href="https://github.com/PedroSCL"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
+</p>
+
+I'm always interested in connecting with people in **Data, Software Engineering, and AI** and learning about opportunities to grow professionally.
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=PedroSCL&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<p align="center"><i>Learning continuously. Building with purpose. Turning ideas into solutions.</i></p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=PedroSCL&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=PedroSCL&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak" />
+</p>
