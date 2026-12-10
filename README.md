@@ -1,110 +1,104 @@
-<!-- Pedro Henrique | GitHub Profile README -->
 
-<h1 align="center">Pedro Henrique</h1>
-<h3 align="center">Computer Science Student | Data & Analytics | Software Development</h3>
+# Hi, I'm Pedro Henrique 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pedroscl">LinkedIn</a> · Brasília, Brazil 🇧🇷
-</p>
+### Computer Science Graduate | Data Analytics | Data Engineering | Automation
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=54B8FF&center=true&vCenter=true&width=750&lines=Turning+data+into+insights;Building+solutions+with+code;Exploring+Data+Engineering+and+AI" alt="Typing SVG" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroscl/)
 
-## 👨‍💻 About Me
+📍 Brasília, Brazil
 
-I'm a **Computer Science student** and **Data Intern at Banco do Brasil**, interested in transforming data into useful insights and building technology solutions to real-world problems.
+## About Me
 
-In my current role, I work with **data, SQL, reports, studies, and dashboards**, supporting analysis and decision-making. Alongside my professional experience, I develop personal projects involving software development, machine learning, and computer vision.
+Computer Science graduate from Universidade Católica de Brasília (UCB), with professional experience in Data at Banco do Brasil.
 
-I'm continuously developing my skills in **Data Analytics, Data Engineering, Python, SQL, and Artificial Intelligence**, while exploring technologies and practices that help build reliable, scalable solutions.
+My background includes data analysis, ETL processes, business intelligence, data governance, data quality and process automation.
 
-- 📊 **Professional experience:** Data analysis, SQL, reporting, and dashboards
-- 🎓 **Education:** B.Sc. in Computer Science (in progress)
-- 🧠 **Interests:** Data Engineering, Analytics, Machine Learning, and Software Development
-- 🚀 **Currently focused on:** Building practical projects and expanding my knowledge of modern data platforms
+I also develop personal and academic projects involving software development, databases, artificial intelligence and API integrations.
 
-## 🛠️ Tech Stack
+Currently seeking new professional opportunities in Data Analytics, Data Engineering, Business Intelligence and Automation.
 
-### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript" alt="Python, Java, JavaScript and TypeScript" />
-</p>
+## Tech Stack
 
-### 📊 Data & Analytics
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL and PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
-  <img src="https://skillicons.dev/icons?i=powerbi" alt="Power BI" />
-</p>
+### Data & Analytics
 
-### 🌐 Frameworks & Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind" alt="React, Next.js, Node.js, FastAPI and Tailwind CSS" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![SAS](https://img.shields.io/badge/SAS-005DAA?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### 🗄️ Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,prisma" alt="Git, GitHub and Prisma" />
-</p>
+### Databases
 
-### 🧠 Areas of Interest
-- Data Analytics & Business Intelligence
-- Data Engineering & Data Pipelines
-- Machine Learning & Computer Vision
-- Big Data & Cloud Computing
-- Full-Stack Development
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-## 🚀 Featured Projects
+### Development & Automation
 
-### 🤟 AI Libras Translator
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
 
-A computer vision and machine learning project designed to recognize Libras signs and convert them into text, with the possibility of audio output.
+### Artificial Intelligence
 
-- **Technologies:** Python, MediaPipe, TensorFlow/Keras, LSTM
-- **Focus:** Landmark extraction, sequential data, model training, and real-time sign recognition
-- **Goal:** Explore how AI can improve accessibility and communication
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
 
-[View project on GitHub](https://github.com/PedroSCL/IA_Tradu-o_LIBRAS)
+## Featured Projects
 
-### 🧡 Fixsi — Service Marketplace
+### AI Libras Translator
 
-A platform concept connecting customers with service professionals and tool rental providers, designed to simplify service discovery, communication, and hiring.
+A computer vision and deep learning prototype designed to recognize Brazilian Sign Language (Libras) gestures and convert them into text and audio.
 
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
-- **Backend:** Fastify, Zod, JWT, Socket.IO
-- **Data & integrations:** PostgreSQL, Prisma, and Asaas payment integration in sandbox
-- **Deployment and infrastructure:** Project work with Vercel and Neon
+- 11 recognized signs
+- Real-time gesture recognition
+- Python, OpenCV, MediaPipe and LSTM
 
-**Focus:** Full-stack development, API design, database modeling, authentication, and product development.
+[View repository](https://github.com/PedroSCL/IA_Tradutor_Libras)
 
-[View project on GitHub](https://github.com/PedroSCL/fixsi)
+### Fixsi — Service Marketplace
 
-## 📚 Continuous Learning
+An academic web platform connecting customers with service professionals and equipment rental providers.
 
-I believe in learning by building. I use personal projects to strengthen my programming fundamentals, explore new tools, and connect theory with practical applications.
+- Full-stack development
+- REST API integration
+- Database modeling
+- Authentication and real-time communication
+- TypeScript, React, Next.js and PostgreSQL
 
-My current learning interests include:
+[View repository](https://github.com/PedroSCL/Fixsi)
 
-- SQL and data modeling
-- Data Warehouses, Data Lakes, and Big Data concepts
-- Cloud platforms such as AWS and Azure
-- Data processing and machine learning workflows
+### Veltis — Business Intelligence & Automation
 
-## 📫 Connect With Me
+Personal SaaS project currently under development, focused on business intelligence, commercial opportunity management and process automation.
 
-<p>
-  <a href="https://www.linkedin.com/in/pedroscl"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
-  <a href="https://github.com/PedroSCL"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
-</p>
+- TypeScript and PostgreSQL
+- Docker and Supabase
+- System architecture and data modeling
+- Business process automation
 
-I'm always interested in connecting with people in **Data, Software Engineering, and AI** and learning about opportunities to grow professionally.
+## Areas of Interest
 
----
+- Data Analytics
+- Data Engineering
+- ETL & Data Pipelines
+- Business Intelligence
+- Data Governance & Quality
+- Process Automation
+- Artificial Intelligence
 
-<p align="center"><i>Learning continuously. Building with purpose. Turning ideas into solutions.</i></p>
+## Currently Exploring
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PedroSCL&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=PedroSCL&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak" />
-</p>
+- Modern data architectures
+- Data Warehouses and Data Lakes
+- Cloud Computing
+- Data orchestration
+
+## Let's Connect
+
+Open to professional opportunities, technical discussions and collaboration.
+
+[LinkedIn](https://www.linkedin.com/in/pedroscl/)
