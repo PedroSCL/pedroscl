@@ -7,7 +7,7 @@
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://pedroscl-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroscl/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrohenrique9353@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=pedrohenrique9353@gmail.com)
 
 ## Sobre mim
 
@@ -157,4 +157,4 @@ Aberto a oportunidades profissionais, conversas técnicas e colaborações.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://pedroscl-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroscl/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrohenrique9353@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=pedrohenrique9353@gmail.com)
