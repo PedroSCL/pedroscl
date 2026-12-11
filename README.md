@@ -3,7 +3,7 @@
 
 **Bacharel em Ciência da Computação · Engenharia de Dados, BI e Automação**
 
-📍 Brasília, DF — Brasil
+📍 Brasília, DF - Brasil
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://pedroscl-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroscl/)
