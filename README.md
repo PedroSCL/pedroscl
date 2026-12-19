@@ -14,7 +14,6 @@
 
 Bacharel em Ciência da Computação (UCB), em Brasília. Fui estagiário de dados no **Banco do Brasil** (abr/2025 – dez/2026), na Diretoria Estratégica de Varejo, área de crédito para pessoa física.
 
-Antes de abrir uma consulta, gosto de entender qual pergunta a análise precisa responder, e depois conferir se os dados realmente sustentam a resposta.
 
 🔎 **Procurando vaga em:** Engenharia de Dados · Análise de Dados · BI · Automação
 
