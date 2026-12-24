@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/capa-escuro.svg"><img src="img/capa-claro.svg" width="100%" alt="Olá, meu nome é Pedro Henrique. Engenharia e análise de dados. Brasília, DF."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/folha-escuro.svg"><img src="img/folha-claro.svg" width="100%" alt="Olá, meu nome é Pedro Henrique. Engenharia e análise de dados. Brasília, DF."></picture>
 
 <p align="center">
 <a href="https://pedroscl-portfolio.vercel.app/"><img src="img/link-portfolio.svg" height="46" alt="Ver o portfólio"></a>
