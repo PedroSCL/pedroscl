@@ -1,93 +1,90 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=190&section=header&text=Pedro%20Henrique%20S.C.%20Lima&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Dados%20%E2%80%A2%20BI%20%E2%80%A2%20Automa%C3%A7%C3%A3o&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Pedro Henrique S.C. Lima · Dados, BI e Automação" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/capa-escuro.svg"><img src="img/capa-claro.svg" width="100%" alt="Olá, meu nome é Pedro Henrique. Engenharia e análise de dados. Brasília, DF."></picture>
 
-<div align="center">
+<p align="center">
+<a href="https://pedroscl-portfolio.vercel.app/"><img src="img/link-portfolio.svg" height="46" alt="Ver o portfólio"></a>
+<a href="https://www.linkedin.com/in/pedroscl/"><img src="img/link-linkedin.svg" height="46" alt="LinkedIn"></a>
+<a href="mailto:pedrohenrique9353@gmail.com"><img src="img/link-email.svg" height="46" alt="E-mail"></a>
+<a href="https://pedroscl-portfolio.vercel.app/curriculo.pdf"><img src="img/link-curriculo.svg" height="46" alt="Currículo"></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&lines=Engenharia+de+Dados+%F0%9F%9B%A0%EF%B8%8F;Business+Intelligence+%F0%9F%93%8A;Automa%C3%A7%C3%A3o+de+processos+%E2%9A%A1;SQL+%E2%80%A2+Python+%E2%80%A2+SAS+%E2%80%A2+Power+BI" alt="Engenharia de Dados · Business Intelligence · Automação de processos" />
+<h2><img src="img/aba-perfil.svg" height="34" align="top" alt="Perfil"></h2>
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://pedroscl-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroscl/)
-[![E-mail](https://img.shields.io/badge/E--mail-06B6D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrohenrique9353@gmail.com)
+Sou bacharel em Ciência da Computação pela Universidade Católica de Brasília, com 1 ano e 8 meses de experiência em dados no Banco do Brasil, na Diretoria Estratégica de Varejo.
 
-</div>
+Meu foco é engenharia de dados: **reunir informações de fontes diferentes, verificar se estão corretas e entregá-las prontas para análise**. Também tenho experiência na etapa seguinte, com consultas, indicadores e painéis.
 
-## 👋 Sobre mim
+Busco uma posição júnior em engenharia ou análise de dados, em Brasília ou remota.
 
-Bacharel em Ciência da Computação (UCB), em Brasília. Fui estagiário de dados no **Banco do Brasil** (abr/2025 – dez/2026), na Diretoria Estratégica de Varejo, área de crédito para pessoa física.
+<h2><img src="img/aba-experiencia.svg" height="34" align="top" alt="Experiência"></h2>
 
+**Estagiário de dados** · Banco do Brasil, Diretoria Estratégica de Varejo · abr 2025 a dez 2026
 
-🔎 **Procurando vaga em:** Engenharia de Dados · Análise de Dados · BI · Automação
+- Painéis em Power BI para gestores, assessores e executivos, alguns disponíveis para toda a Diretoria de Varejo.
+- ETL em SQL, Python e SAS Guide para integrar as fontes de crédito para pessoa física.
+- Automação de tarefas manuais, que passaram de minutos para segundos.
+- Documentação da origem e das regras de cada indicador.
 
-## 💼 Banco do Brasil · Estagiário de Dados
+> **Projeto de destaque: mensageria automática de convênios.** Quando um convênio obtinha taxa ou prazo melhor, o processo identificava os clientes vinculados, localizava a agência de cada um e avisava o gerente responsável por e-mail. Aumentaram os contatos com clientes e o volume de crédito liberado.
 
-- 📬 **Mensageria automática de convênios:** quando um convênio ganhava condições melhores (taxa, prazo), o processo cruzava os clientes vinculados com as agências onde cada um estava encarteirado e avisava por e-mail os gerentes que podiam procurá-los. Isso aumentou bastante os contatos com esses clientes e o volume de crédito desembolsado.
-- 📊 **Dashboards em Power BI** usados por gestores, assessores, equipes estratégicas e executivos, alguns publicados para toda a Diretoria de Varejo.
-- 🔄 **Pipelines ETL** em SQL, Python e SAS Guide integrando várias fontes de dados de crédito PF.
-- ⚡ **Automação de processos manuais:** etapas que levavam minutos passaram a rodar em segundos.
-- 📝 Documentação de fontes e regras de negócio para dar rastreabilidade aos indicadores.
-
-## 🚀 Projetos
+<h2><img src="img/aba-projetos.svg" height="34" align="top" alt="Projetos"></h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [Veltis](https://github.com/PedroSCL/assistente-comercial-whatsapp)
-**SaaS de atendimento e BI** · em desenvolvimento
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/cota-escuro.svg"><img src="img/cota-claro.svg" width="100%" alt="Maiores despesas da cota em 2024, em milhões de reais: divulgação 100,1; veículos 42,2; passagens 42,0; escritório 32,5; combustível 22,2"></picture>
 
-Atende clientes pelo WhatsApp com IA, registra pedidos de orçamento e passa a conversa para uma pessoa quando o cliente pede. Tem isolamento por empresa (RLS) e um módulo de CRM/funil.
+**Lakehouse da cota parlamentar** · em andamento
 
-`TypeScript` `PostgreSQL` `Supabase` `Docker`
+Gastos da cota dos deputados federais, a partir dos dados abertos da Câmara. A camada bronze guarda os arquivos originais. As camadas prata e ouro são as próximas etapas. No gráfico, as maiores despesas de 2024, em milhões de reais.
+
+`Python` `PySpark` `Delta Lake` `Databricks`
 
 </td>
 <td width="50%" valign="top">
 
-### ✋ [IA Tradutor de Libras](https://github.com/PedroSCL/IA_Tradutor_Libras)
-**Visão computacional**
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/libras-escuro.svg"><img src="img/libras-claro.svg" width="100%" alt="Mão aberta com os 21 pontos marcados pelo MediaPipe"></picture>
 
-Reconhece 11 sinais de Libras em tempo real e transforma em texto e áudio.
+**[Tradutor de Libras](https://github.com/PedroSCL/IA_Tradutor_Libras)** · [demo](https://pedroscl.github.io/IA_Tradutor_Libras/)
 
-`Python` `OpenCV` `MediaPipe` `LSTM`
+Reconhece 11 sinais pela webcam, com resposta em áudio. A demo roda no navegador, e o vídeo não sai do aparelho.
+
+`Python` `scikit-learn` `MediaPipe` `OpenCV`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🛠️ [Fixsi](https://github.com/PedroSCL/Fixsi)
-**Marketplace de serviços** · [demo](https://fixsi-web-nbvh.vercel.app)
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/fixsi-escuro.svg"><img src="img/fixsi-claro.svg" width="100%" alt="Tela inicial do Fixsi"></picture>
 
-Conecta clientes a prestadores e locadores de equipamentos. Tem API REST, autenticação e chat em tempo real.
+**[Fixsi](https://github.com/PedroSCL/Fixsi)** · [demo](https://fixsi-web-nbvh.vercel.app/) · acadêmico
 
-`TypeScript` `React` `Next.js` `PostgreSQL`
+Plataforma para contratar profissionais e alugar equipamentos, com agenda, negociação de preço e chat em tempo real.
+
+`TypeScript` `Next.js` `Fastify` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
-### 🍰 Doce Ponto
-**Automação de processos** · acadêmico
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/veltis-escuro.svg"><img src="img/veltis-claro.svg" width="100%" alt="Conversa em balões de mensagem"></picture>
 
-Cinco automações implementadas e validadas no fluxo de pedidos, produção, entregas e notificações.
+**Veltis** · em desenvolvimento, código privado
 
-`Zapier` `Google Sheets` `Google Forms`
+Atendimento de empresas pelo WhatsApp com IA. Registra pedidos de orçamento e transfere a conversa para uma pessoa quando solicitado.
+
+`TypeScript` `PostgreSQL` `Supabase` `Docker`
 
 </td>
 </tr>
 </table>
 
-## 🧰 Stack
+**Doce Ponto** · acadêmico, em dupla. Cinco automações para gestão de pedidos: cada formulário aciona o registro, a produção, a entrega e as notificações. `Zapier` `Google Forms` `Google Sheets`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,supabase,docker,ts,nodejs,react,nextjs,git&perline=10" alt="Python, PostgreSQL, MySQL, Supabase, Docker, TypeScript, Node.js, React, Next.js, Git" />
-</p>
+<h2><img src="img/aba-competencias.svg" height="34" align="top" alt="Competências"></h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/SAS_Guide-005DAA?style=for-the-badge" alt="SAS Guide" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-</p>
+| Experiência profissional | Projetos | Em estudo |
+| --- | --- | --- |
+| SQL, Python, Power BI, SAS Guide, MySQL | PostgreSQL, TypeScript, Next.js, Node.js, scikit-learn, Docker, Zapier | PySpark, Delta Lake, Databricks |
 
-<p align="center"><b>📚 Estudando agora:</b> Apache Spark (PySpark) e orquestração de pipelines</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=110&section=footer" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/rodape-escuro.svg"><img src="img/rodape-claro.svg" width="100%" alt="Obrigado pela visita. Fico à disposição para conversar."></picture>
