@@ -21,7 +21,7 @@ Busco uma posição júnior em engenharia ou análise de dados, em Brasília ou 
 
 - Painéis em Power BI para gestores, assessores e executivos, alguns disponíveis para toda a Diretoria de Varejo.
 - ETL em SQL, Python e SAS Guide para integrar as fontes de crédito para pessoa física.
-- Automação de tarefas manuais, que passaram de minutos para segundos.
+- Automação de relatórios gerenciais, que passaram de horas para minutos.
 - Documentação da origem e das regras de cada indicador.
 
 > **Projeto de destaque: mensageria automática de convênios.** Quando um convênio obtinha taxa ou prazo melhor, o processo identificava os clientes vinculados, localizava a agência de cada um e avisava o gerente responsável por e-mail. Aumentaram os contatos com clientes e o volume de crédito liberado.
@@ -34,9 +34,9 @@ Busco uma posição júnior em engenharia ou análise de dados, em Brasília ou 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/cota-escuro.svg"><img src="img/cota-claro.svg" width="100%" alt="Maiores despesas da cota em 2024, em milhões de reais: divulgação 100,1; veículos 42,2; passagens 42,0; escritório 32,5; combustível 22,2"></picture>
 
-**Lakehouse da cota parlamentar** · em andamento
+**Lakehouse da cota parlamentar** · concluído
 
-Gastos da cota dos deputados federais, a partir dos dados abertos da Câmara. A camada bronze guarda os arquivos originais. As camadas prata e ouro são as próximas etapas. No gráfico, as maiores despesas de 2024, em milhões de reais.
+Gastos da cota dos deputados federais, a partir dos dados abertos da Câmara. O pipeline organiza 888 mil despesas, que somam R$ 1 bilhão entre 2023 e 2026, nas camadas bronze, prata e ouro. No gráfico, as maiores despesas de 2024, em milhões de reais.
 
 `Python` `PySpark` `Delta Lake` `Databricks`
 
@@ -79,12 +79,10 @@ Atendimento de empresas pelo WhatsApp com IA. Registra pedidos de orçamento e t
 </tr>
 </table>
 
-**Doce Ponto** · acadêmico, em dupla. Cinco automações para gestão de pedidos: cada formulário aciona o registro, a produção, a entrega e as notificações. `Zapier` `Google Forms` `Google Sheets`
-
 <h2><img src="img/aba-competencias.svg" height="34" align="top" alt="Competências"></h2>
 
-| Experiência profissional | Projetos | Em estudo |
-| --- | --- | --- |
-| SQL, Python, Power BI, SAS Guide, MySQL | PostgreSQL, TypeScript, Next.js, Node.js, scikit-learn, Docker, Zapier | PySpark, Delta Lake, Databricks |
+| Experiência profissional | Projetos |
+| --- | --- |
+| SQL, Python, Power BI, SAS Guide, MySQL | PySpark, Delta Lake, Databricks, PostgreSQL, TypeScript, Next.js, Node.js, scikit-learn, Docker |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/rodape-escuro.svg"><img src="img/rodape-claro.svg" width="100%" alt="Obrigado pela visita. Fico à disposição para conversar."></picture>
